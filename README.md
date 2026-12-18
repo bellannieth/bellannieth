@@ -31,22 +31,6 @@ Solidity · LayerZero OFT · Node.js · GCP
 [![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
 
-## 🏗️ How I build
-
-- **Ship small, ship daily.** Small commits, visible progress, public repos.
-- **Serverless first.** Cloud Run + Firestore keeps infra cost near zero until there's traffic.
-- **Composable by default.** Protocols and APIs that other builders can plug into.
-- **Cross-chain native.** Omnichain token design from day one, not bolted on later.
-
-## 📍 Focus areas
-
-`prediction markets` · `DeFi primitives` · `stablecoin design` · `omnichain tokens` · `AI agents` · `developer tooling`
-
-## 🤝 Open to
-
-- Collaborating on DeFi and prediction-market infra
-- Hackathons and bounties
-- Feedback on contracts and architecture. PRs and issues welcome on any repo.
 
 ## 📫 Find me
 
