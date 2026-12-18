@@ -1,12 +1,13 @@
-<!-- bellannie github profile readme -->
+<!-- carsey github profile readme -->
 
 <div align="center">
 
-```
-$ whoami → Bellannie — solo founder, shipping Web3 infra
-```
+# Carsey
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=1200&color=00FFAA&center=true&width=520&lines=building+DeFi+primitives+in+public;CDP+stablecoin+%C2%B7+cross-chain+via+LayerZero+OFT;prediction+market+tooling+for+Polymarket;ship+daily+%C2%B7+commit+often;%40Bellannieth)
+**Building DeFi and prediction-market infrastructure.**
+Solidity · LayerZero OFT · Node.js · GCP
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=1200&color=00FFAA&center=true&width=520&lines=CDP+stablecoin+%C2%B7+omnichain+via+LayerZero+OFT;Polymarket+data+%2B+trading+tooling;AI+agents+on+Vertex+AI)
 
 </div>
 
