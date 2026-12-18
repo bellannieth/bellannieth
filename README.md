@@ -13,17 +13,6 @@ Solidity · LayerZero OFT · Node.js · GCP
 
 ---
 
-## 🔧 Currently building
-
-| Project | What it is | Stack |
-|---|---|---|
-| **BEDROCK** | Decentralized CDP stablecoin with cross-chain support | Solidity, LayerZero OFT |
-| **Polymarket Power Tools** | Tooling and data layer for prediction-market traders | Node.js, Cloud Run, Firestore |
-| **JarvX** | AI-driven agent tooling | Node.js, Vertex AI |
-| **Apex Hub** | Creator and campaign platform | Node.js, Firestore |
-
-<!-- add repo links: [BEDROCK](https://github.com/bellannieth/...) -->
-
 ## 🧱 Tech stack
 
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
